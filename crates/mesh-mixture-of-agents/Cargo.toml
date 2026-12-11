@@ -4,8 +4,8 @@ version.workspace = true
 edition = "2024"
 description = "Mixture-of-Agents — fan out to heterogeneous LLMs, arbitrate, return one response"
 license.workspace = true
-repository = "https://github.com/Mesh-LLM/mesh-llm"
-homepage = "https://github.com/Mesh-LLM/mesh-llm"
+repository = "https://github.com/Mesh-LLM/moa-plugin"
+homepage = "https://github.com/Mesh-LLM/moa-plugin"
 readme = "README.md"
 
 [dependencies]

@@ -40,6 +40,13 @@ pub async fn run(stream: mesh_llm_plugin::LocalStream) -> anyhow::Result<()> {
     PluginRuntime::run_with_stream(plugin(), stream).await
 }
 
+/// Serve this plugin as an external process: connect to the host over the
+/// stream the host provides through the environment (see
+/// [`PluginRuntime::run`]) and run the committee there.
+pub async fn run_standalone() -> anyhow::Result<()> {
+    PluginRuntime::run(plugin()).await
+}
+
 /// How long a turn waits for better answers before shipping what it has.
 struct PatienceProfile {
     first_answer_grace: Duration,
