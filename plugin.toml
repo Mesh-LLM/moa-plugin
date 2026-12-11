@@ -1,0 +1,4 @@
+name = "mesh-moa"
+version = "0.1.0"
+description = "Mixture-of-Agents committee plugin for Mesh LLM: routes model \"mesh\" to a worker committee with reducer synthesis"
+command = "mesh-moa"
